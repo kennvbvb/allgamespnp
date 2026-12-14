@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T09:20:43.155Z",
+  "checkedAt": "2026-12-14T15:10:42.136Z",
   "games": {
     "game": {
       "ok": true,
@@ -82,10 +82,10 @@
       "status": "HTTP 200"
     },
     "game-21": {
-      "ok": true,
-      "status": "HTTP 200"
+      "ok": false,
+      "status": "timeout"
     }
   },
-  "brokenCount": 0,
+  "brokenCount": 1,
   "total": 21
 }
